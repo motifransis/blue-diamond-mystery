@@ -1,0 +1,10 @@
+{
+  "name": "תעלומת היהלום הכחול — מוזיאון אורורה",
+  "short_name": "היהלום הכחול",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#172638",
+  "theme_color": "#172638"
+}
